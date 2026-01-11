@@ -1,0 +1,65 @@
+
+## Customise
+- Credentials: edit `const ADMIN = {u:'admin',p:'demo123'}` near top of script.  
+- Colours: CSS custom properties under `:root` (lines 3-14).  
+- Brand name: change `.logo` text.
+
+## WordPress Migration
+The same UI is being packaged as a WP plugin (CPT + REST + React build).  
+When ready, drop the plugin folder into `/wp-content/plugins/` and activate.
+
+## License
+No licence – free for commercial & private use.  
+No warranty – use at your own risk.
+
+## Author
+[A-Eye Digital Solutions] – questions via GitHub issues.
+
+
+
+
+A-Eye Digital Solutions – Command Center (Preview)
+==================================================
+
+A single-file, zero-dependency dashboard for managing multiple online
+businesses / projects.  Dark-mode, glass-morphic UI with neon accents,
+3-D hover states, and live profit/expense rollup.
+
+FEATURES
+--------
+- Add, edit, delete projects on the fly (name, status, revenue, expenses,
+  payout dates, client email, repo/docs links, notes)
+- Real-time profit bar: total revenue, expenses, net profit, margin %
+- Global task list (today / this week) – conversational, no workflow
+  enforcement
+- Login gate for admin-only access (credentials editable in source)
+- Card + list view toggle
+- All data persists in browser localStorage (refresh-safe)
+
+QUICK START
+-----------
+1. Save index.html anywhere.
+2. Double-click → browser opens.
+3. Log in with default admin / demo123.
+4. Click "+ New Project" to seed the board.
+
+CUSTOMISE
+---------
+- Credentials: edit const ADMIN = {u:'admin',p:'demo123'} near top of
+  script.
+- Colours: CSS custom properties under :root (lines 3-14).
+- Brand name: change .logo text.
+
+WORDPRESS MIGRATION
+-------------------
+The same UI is being packaged as a WP plugin (CPT + REST + React build).
+When ready, drop the plugin folder into /wp-content/plugins/ and activate.
+
+LICENSE
+-------
+No licence – free for commercial & private use.
+No warranty – use at your own risk.
+
+AUTHOR
+------
+A-Eye Digital Solutions – questions via GitHub issues.
